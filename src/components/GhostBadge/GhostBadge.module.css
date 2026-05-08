@@ -57,6 +57,10 @@
   color: #c95a5c;
   background: rgba(184, 72, 74, 0.14);
   border-color: rgba(184, 72, 74, 0.4);
+  box-shadow: 0 0 6px rgba(198, 0, 3, 0.973);
+  border-width: 10px;
+  text-transform: uppercase ;
+  font-weight: bold;
 }
 
 .type-shade {

@@ -20,10 +20,17 @@ export default function PropertyCard({ property }) {
   } = property
 
   return (
-    <Link to={`/property/${id}`} className={styles.card}>
+    <div to={`/property/${id}`} className={styles.card}>
       <div className={styles.imageWrap}>
         <img src={image} alt={title} className={styles.image} loading="lazy" />
         <div className={styles.imageOverlay} />
+
+        {hauntingRating === 5 && (
+            <div className={styles.catastrophicBanner}>
+            CATASTROPHIC
+            </div>
+          )}
+
         <div className={styles.badgeRow}>
           <GhostBadge type={primaryHaunting} size="sm" />
         </div>
@@ -48,6 +55,6 @@ export default function PropertyCard({ property }) {
           <PriceTag price={price} negotiable={negotiable} size="md" />
         </div>
       </div>
-    </Link>
+    </div>
   )
 }
